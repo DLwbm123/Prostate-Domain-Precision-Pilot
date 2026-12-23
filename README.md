@@ -1,5 +1,7 @@
 # Two-site continual prostate segmentation
 
+[Three-seed follow-up on scan normalization and retention](phase2/README.md)
+
 A one-seed, no-replay mechanism pilot on the first transition of the Domain-CL benchmark. The question is whether preserving correlations in the old predictive precision helps when a single network adapts to a new MRI site. The original benchmark is unchanged.
 
 ## Held-out results

@@ -1,0 +1,448 @@
+{
+  "seed": 1,
+  "sites": {
+    "val_BIDMC": 2,
+    "val_HK": 2,
+    "test_BIDMC": 3,
+    "test_HK": 3,
+    "unseen_ISBI_val": 4
+  },
+  "arms": {
+    "before": {
+      "current": {
+        "val_BIDMC": {
+          "Dice": 73.96008623004295
+        },
+        "val_HK": {
+          "Dice": 64.76715101093639
+        },
+        "test_BIDMC": {
+          "Dice": 72.74470232846188
+        },
+        "test_HK": {
+          "Dice": 56.58698915089441
+        },
+        "unseen_ISBI_val": {
+          "Dice": 7.075281783179337
+        }
+      },
+      "source": {
+        "val_BIDMC": {
+          "Dice": 73.96008623004295
+        },
+        "val_HK": {
+          "Dice": 64.76715101093639
+        },
+        "test_BIDMC": {
+          "Dice": 72.74470232846188
+        },
+        "test_HK": {
+          "Dice": 56.58698915089441
+        },
+        "unseen_ISBI_val": {
+          "Dice": 7.075281783179337
+        }
+      },
+      "pooled": {
+        "val_BIDMC": {
+          "Dice": 73.96008623004295
+        },
+        "val_HK": {
+          "Dice": 64.76715101093639
+        },
+        "test_BIDMC": {
+          "Dice": 72.74470232846188
+        },
+        "test_HK": {
+          "Dice": 56.58698915089441
+        },
+        "unseen_ISBI_val": {
+          "Dice": 7.075281783179337
+        }
+      },
+      "volume": {
+        "val_BIDMC": {
+          "Dice": 69.37697802047961
+        },
+        "val_HK": {
+          "Dice": 47.17890577257817
+        },
+        "test_BIDMC": {
+          "Dice": 72.45782953363886
+        },
+        "test_HK": {
+          "Dice": 42.9536135465599
+        },
+        "unseen_ISBI_val": {
+          "Dice": 6.933350527752314
+        }
+      },
+      "fixed": {
+        "val_BIDMC": {
+          "Dice": 67.47831733197062
+        },
+        "val_HK": {
+          "Dice": 44.855759746812694
+        },
+        "test_BIDMC": {
+          "Dice": 73.36382490089463
+        },
+        "test_HK": {
+          "Dice": 38.515429739870065
+        },
+        "unseen_ISBI_val": {
+          "Dice": 8.673728597024839
+        }
+      },
+      "adaptive": {
+        "val_BIDMC": {
+          "Dice": 68.33770042019204,
+          "mean_drift_mass": 0.20830413699150085
+        },
+        "val_HK": {
+          "Dice": 47.59529646543058,
+          "mean_drift_mass": 0.22385966777801514
+        },
+        "test_BIDMC": {
+          "Dice": 73.69157803975614,
+          "mean_drift_mass": 0.19691631197929382
+        },
+        "test_HK": {
+          "Dice": 40.56287325200954,
+          "mean_drift_mass": 0.2154715657234192
+        },
+        "unseen_ISBI_val": {
+          "Dice": 8.076172500941707,
+          "mean_drift_mass": 0.2399604320526123
+        }
+      }
+    },
+    "Sequential": {
+      "current": {
+        "val_BIDMC": {
+          "Dice": 40.13026718639732
+        },
+        "val_HK": {
+          "Dice": 72.6807839400941
+        },
+        "test_BIDMC": {
+          "Dice": 49.576788910212805
+        },
+        "test_HK": {
+          "Dice": 78.05151523646322
+        },
+        "unseen_ISBI_val": {
+          "Dice": 31.264717481728667
+        }
+      },
+      "source": {
+        "val_BIDMC": {
+          "Dice": 46.14456863574713
+        },
+        "val_HK": {
+          "Dice": 52.93615081520005
+        },
+        "test_BIDMC": {
+          "Dice": 40.66019776403728
+        },
+        "test_HK": {
+          "Dice": 53.255590842990706
+        },
+        "unseen_ISBI_val": {
+          "Dice": 4.31568888892969
+        }
+      },
+      "pooled": {
+        "val_BIDMC": {
+          "Dice": 55.169243093457936
+        },
+        "val_HK": {
+          "Dice": 71.45323971815236
+        },
+        "test_BIDMC": {
+          "Dice": 54.92605364335026
+        },
+        "test_HK": {
+          "Dice": 71.70553390042978
+        },
+        "unseen_ISBI_val": {
+          "Dice": 15.507625264294902
+        }
+      },
+      "volume": {
+        "val_BIDMC": {
+          "Dice": 56.33001619794965
+        },
+        "val_HK": {
+          "Dice": 71.0724338394237
+        },
+        "test_BIDMC": {
+          "Dice": 57.826241306345054
+        },
+        "test_HK": {
+          "Dice": 77.65183874814372
+        },
+        "unseen_ISBI_val": {
+          "Dice": 20.21395956123228
+        }
+      },
+      "fixed": {
+        "val_BIDMC": {
+          "Dice": 51.30673600895947
+        },
+        "val_HK": {
+          "Dice": 71.40372412191675
+        },
+        "test_BIDMC": {
+          "Dice": 56.356633367246616
+        },
+        "test_HK": {
+          "Dice": 77.7540662542811
+        },
+        "unseen_ISBI_val": {
+          "Dice": 27.73853982179618
+        }
+      },
+      "adaptive": {
+        "val_BIDMC": {
+          "Dice": 51.7320437452911,
+          "mean_drift_mass": 0.2109541893005371
+        },
+        "val_HK": {
+          "Dice": 72.87024098403128,
+          "mean_drift_mass": 0.2089897245168686
+        },
+        "test_BIDMC": {
+          "Dice": 55.96780378029237,
+          "mean_drift_mass": 0.19423292577266693
+        },
+        "test_HK": {
+          "Dice": 77.31480846573317,
+          "mean_drift_mass": 0.20274010300636292
+        },
+        "unseen_ISBI_val": {
+          "Dice": 27.316955314651725,
+          "mean_drift_mass": 0.2234499603509903
+        }
+      }
+    },
+    "Diagonal": {
+      "current": {
+        "val_BIDMC": {
+          "Dice": 43.221056548041325
+        },
+        "val_HK": {
+          "Dice": 73.08757753279517
+        },
+        "test_BIDMC": {
+          "Dice": 50.78779401304917
+        },
+        "test_HK": {
+          "Dice": 77.76724530179602
+        },
+        "unseen_ISBI_val": {
+          "Dice": 30.862643949798745
+        }
+      },
+      "source": {
+        "val_BIDMC": {
+          "Dice": 53.69073692185047
+        },
+        "val_HK": {
+          "Dice": 59.66944643172259
+        },
+        "test_BIDMC": {
+          "Dice": 44.92588150084237
+        },
+        "test_HK": {
+          "Dice": 59.40193827530545
+        },
+        "unseen_ISBI_val": {
+          "Dice": 5.3573310785900174
+        }
+      },
+      "pooled": {
+        "val_BIDMC": {
+          "Dice": 56.67118728721688
+        },
+        "val_HK": {
+          "Dice": 73.40526618930316
+        },
+        "test_BIDMC": {
+          "Dice": 54.3844457242957
+        },
+        "test_HK": {
+          "Dice": 72.78856531619519
+        },
+        "unseen_ISBI_val": {
+          "Dice": 17.158480945901303
+        }
+      },
+      "volume": {
+        "val_BIDMC": {
+          "Dice": 57.35969000152498
+        },
+        "val_HK": {
+          "Dice": 70.99358593363647
+        },
+        "test_BIDMC": {
+          "Dice": 57.946194832157104
+        },
+        "test_HK": {
+          "Dice": 77.32105333236177
+        },
+        "unseen_ISBI_val": {
+          "Dice": 20.53212044240128
+        }
+      },
+      "fixed": {
+        "val_BIDMC": {
+          "Dice": 52.04753950243336
+        },
+        "val_HK": {
+          "Dice": 70.81731996877038
+        },
+        "test_BIDMC": {
+          "Dice": 56.838974695998935
+        },
+        "test_HK": {
+          "Dice": 77.64661091337537
+        },
+        "unseen_ISBI_val": {
+          "Dice": 26.77577167758126
+        }
+      },
+      "adaptive": {
+        "val_BIDMC": {
+          "Dice": 52.84860480920467,
+          "mean_drift_mass": 0.21138060092926025
+        },
+        "val_HK": {
+          "Dice": 72.03840652681336,
+          "mean_drift_mass": 0.2090958058834076
+        },
+        "test_BIDMC": {
+          "Dice": 56.33295298466447,
+          "mean_drift_mass": 0.1943572461605072
+        },
+        "test_HK": {
+          "Dice": 77.33332806716176,
+          "mean_drift_mass": 0.20278167724609375
+        },
+        "unseen_ISBI_val": {
+          "Dice": 26.09343197577559,
+          "mean_drift_mass": 0.2238103449344635
+        }
+      }
+    },
+    "Structured": {
+      "current": {
+        "val_BIDMC": {
+          "Dice": 41.56373553204875
+        },
+        "val_HK": {
+          "Dice": 73.4490764365821
+        },
+        "test_BIDMC": {
+          "Dice": 50.32468902638742
+        },
+        "test_HK": {
+          "Dice": 78.11990990985545
+        },
+        "unseen_ISBI_val": {
+          "Dice": 29.148827919928124
+        }
+      },
+      "source": {
+        "val_BIDMC": {
+          "Dice": 62.0069683230937
+        },
+        "val_HK": {
+          "Dice": 72.55389672114975
+        },
+        "test_BIDMC": {
+          "Dice": 60.837052900426
+        },
+        "test_HK": {
+          "Dice": 71.41382313341366
+        },
+        "unseen_ISBI_val": {
+          "Dice": 16.931386422728842
+        }
+      },
+      "pooled": {
+        "val_BIDMC": {
+          "Dice": 55.80911748221208
+        },
+        "val_HK": {
+          "Dice": 76.15376785499726
+        },
+        "test_BIDMC": {
+          "Dice": 57.46781781247251
+        },
+        "test_HK": {
+          "Dice": 75.62871043146009
+        },
+        "unseen_ISBI_val": {
+          "Dice": 22.892220202328524
+        }
+      },
+      "volume": {
+        "val_BIDMC": {
+          "Dice": 56.79014893661869
+        },
+        "val_HK": {
+          "Dice": 71.89255603684418
+        },
+        "test_BIDMC": {
+          "Dice": 58.39868794916542
+        },
+        "test_HK": {
+          "Dice": 77.74867355352231
+        },
+        "unseen_ISBI_val": {
+          "Dice": 18.084563105981314
+        }
+      },
+      "fixed": {
+        "val_BIDMC": {
+          "Dice": 53.715198945250194
+        },
+        "val_HK": {
+          "Dice": 71.8444566052683
+        },
+        "test_BIDMC": {
+          "Dice": 57.60153162901714
+        },
+        "test_HK": {
+          "Dice": 77.80731535284166
+        },
+        "unseen_ISBI_val": {
+          "Dice": 24.489429544306915
+        }
+      },
+      "adaptive": {
+        "val_BIDMC": {
+          "Dice": 55.47231604890172,
+          "mean_drift_mass": 0.21107745170593262
+        },
+        "val_HK": {
+          "Dice": 73.06080616930899,
+          "mean_drift_mass": 0.208734929561615
+        },
+        "test_BIDMC": {
+          "Dice": 57.708301437444945,
+          "mean_drift_mass": 0.1941816806793213
+        },
+        "test_HK": {
+          "Dice": 77.4497290054968,
+          "mean_drift_mass": 0.20231732726097107
+        },
+        "unseen_ISBI_val": {
+          "Dice": 24.31805200130347,
+          "mean_drift_mass": 0.2237556278705597
+        }
+      }
+    }
+  }
+}
