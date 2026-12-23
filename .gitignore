@@ -1,0 +1,8 @@
+*.pt
+*.ckpt
+*.h5
+*.log
+*.nii*
+*.part
+progress.json
+__pycache__/
