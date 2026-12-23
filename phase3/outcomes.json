@@ -1,0 +1,546 @@
+{
+  "counts": {
+    "val_BIDMC": 2,
+    "val_HK": 2,
+    "test_BIDMC": 3,
+    "test_HK": 3,
+    "unseen_ISBI_val": 4
+  },
+  "check_error": 5.522876668975603e-16,
+  "seeds": {
+    "1": {
+      "geometry": {
+        "probes": 78,
+        "rank": 32,
+        "avg_gate": 0.18993276357650757,
+        "avg_abs_conditional_gap": 0.0012161576887592673,
+        "squared_gate_term": 0.0001991824246942997,
+        "fixed": {
+          "trace": 3550.568985370355,
+          "kept": 3268.7170610402136,
+          "fraction": 0.9206178149216436,
+          "ortho_error": 0.0000027418136596679688,
+          "overlap_with_marginal": 0.6713379621505737
+        },
+        "conditional": {
+          "trace": 2241.5330119227583,
+          "kept": 1941.5826955381026,
+          "fraction": 0.8661851889803924,
+          "ortho_error": 0.0000035762786865234375,
+          "overlap_with_marginal": 0.7715790867805481
+        },
+        "marginal": {
+          "trace": 1970.817263150471,
+          "kept": 1704.3534567294103,
+          "fraction": 0.864795274831771,
+          "ortho_error": 0.000004172325134277344,
+          "diagonal_trace": 1704.353515625
+        }
+      },
+      "updates": {
+        "fixed": {
+          "move": 0.3528408110141754,
+          "quadratics": {
+            "fixed": 0.0000020269485503376927,
+            "conditional": 0.007288022432476282,
+            "marginal": 0.004057610407471657
+          }
+        },
+        "conditional": {
+          "move": 0.3515832722187042,
+          "quadratics": {
+            "fixed": 0.011269964277744293,
+            "conditional": 0.0000027558273814065615,
+            "marginal": 0.003832606365904212
+          }
+        },
+        "marginal_diag": {
+          "move": 0.34927916526794434,
+          "quadratics": {
+            "fixed": 0.03307878598570824,
+            "conditional": 0.01661153882741928,
+            "marginal": 0.016286443918943405
+          }
+        },
+        "marginal": {
+          "move": 0.3522661030292511,
+          "quadratics": {
+            "fixed": 0.005840033292770386,
+            "conditional": 0.004138506017625332,
+            "marginal": 0.000002506590817574761
+          }
+        }
+      },
+      "arms": {
+        "before": {
+          "adaptive": {
+            "val_BIDMC": 68.33770042019204,
+            "val_HK": 47.59529646543058,
+            "test_BIDMC": 73.69157803975614,
+            "test_HK": 40.56287325200954,
+            "unseen_ISBI_val": 8.076172500941707
+          },
+          "integrated": {
+            "val_BIDMC": 69.6775060566156,
+            "val_HK": 53.445694758846635,
+            "test_BIDMC": 73.91649566355713,
+            "test_HK": 45.257658372252024,
+            "unseen_ISBI_val": 7.639091151410348
+          }
+        },
+        "Sequential": {
+          "adaptive": {
+            "val_BIDMC": 51.7320437452911,
+            "val_HK": 72.87024098403128,
+            "test_BIDMC": 55.96780378029237,
+            "test_HK": 77.31480846573317,
+            "unseen_ISBI_val": 27.316955314651725
+          },
+          "integrated": {
+            "val_BIDMC": 52.635657093642465,
+            "val_HK": 74.02400974005351,
+            "test_BIDMC": 56.02865303535041,
+            "test_HK": 76.77582039969658,
+            "unseen_ISBI_val": 25.392956432181066
+          }
+        },
+        "Structured": {
+          "adaptive": {
+            "val_BIDMC": 55.47231604890172,
+            "val_HK": 73.06080616930899,
+            "test_BIDMC": 57.708301437444945,
+            "test_HK": 77.4497290054968,
+            "unseen_ISBI_val": 24.31805200130347
+          },
+          "integrated": {
+            "val_BIDMC": 56.89356710724379,
+            "val_HK": 74.14397526186013,
+            "test_BIDMC": 58.07967659182458,
+            "test_HK": 77.24673158988509,
+            "unseen_ISBI_val": 24.037551294551918
+          }
+        },
+        "fixed": {
+          "adaptive": {
+            "val_BIDMC": 55.18394551009868,
+            "val_HK": 73.20546482104837,
+            "test_BIDMC": 57.52085971271299,
+            "test_HK": 77.68115871634669,
+            "unseen_ISBI_val": 26.77476597291882
+          },
+          "integrated": {
+            "val_BIDMC": 57.095367742145825,
+            "val_HK": 74.4338322468443,
+            "test_BIDMC": 57.741117461238765,
+            "test_HK": 77.38693001808187,
+            "unseen_ISBI_val": 26.03679100130971
+          }
+        },
+        "conditional": {
+          "adaptive": {
+            "val_BIDMC": 53.88197869004962,
+            "val_HK": 73.45855381042298,
+            "test_BIDMC": 56.52966017661045,
+            "test_HK": 77.24643661796628,
+            "unseen_ISBI_val": 26.364243606122272
+          },
+          "integrated": {
+            "val_BIDMC": 55.80411391098319,
+            "val_HK": 74.49227723382332,
+            "test_BIDMC": 56.79976748279525,
+            "test_HK": 76.69540948291674,
+            "unseen_ISBI_val": 24.955053829590806
+          }
+        },
+        "marginal_diag": {
+          "adaptive": {
+            "val_BIDMC": 52.37826568741019,
+            "val_HK": 72.10917449497222,
+            "test_BIDMC": 56.1509072753924,
+            "test_HK": 77.13443366575186,
+            "unseen_ISBI_val": 26.16543695462725
+          },
+          "integrated": {
+            "val_BIDMC": 53.84096190063437,
+            "val_HK": 73.48473518864944,
+            "test_BIDMC": 56.1302852544171,
+            "test_HK": 76.7148337596602,
+            "unseen_ISBI_val": 24.755946188911604
+          }
+        },
+        "marginal": {
+          "adaptive": {
+            "val_BIDMC": 53.9296895471321,
+            "val_HK": 73.94227199670964,
+            "test_BIDMC": 56.46704617839261,
+            "test_HK": 77.29607291666186,
+            "unseen_ISBI_val": 27.461963221299854
+          },
+          "integrated": {
+            "val_BIDMC": 56.17799823669222,
+            "val_HK": 75.024957027636,
+            "test_BIDMC": 56.84401788488864,
+            "test_HK": 76.89012498212266,
+            "unseen_ISBI_val": 26.1331833976527
+          }
+        }
+      }
+    },
+    "2": {
+      "geometry": {
+        "probes": 78,
+        "rank": 32,
+        "avg_gate": 0.19447024166584015,
+        "avg_abs_conditional_gap": 0.001162294065579772,
+        "squared_gate_term": 0.00007012018613750115,
+        "fixed": {
+          "trace": 3236.4623784200894,
+          "kept": 2980.2638581160095,
+          "fraction": 0.9208399510489148,
+          "ortho_error": 0.000003337860107421875,
+          "overlap_with_marginal": 0.7107222676277161
+        },
+        "conditional": {
+          "trace": 2174.1611735415017,
+          "kept": 1876.224580638497,
+          "fraction": 0.8629648084379621,
+          "ortho_error": 0.000003635883331298828,
+          "overlap_with_marginal": 0.7583847045898438
+        },
+        "marginal": {
+          "trace": 1953.1201527276962,
+          "kept": 1690.5952010313324,
+          "fraction": 0.8655868911445486,
+          "ortho_error": 0.000002384185791015625,
+          "diagonal_trace": 1690.59521484375
+        }
+      },
+      "updates": {
+        "fixed": {
+          "move": 0.35856398940086365,
+          "quadratics": {
+            "fixed": 0.00001502826125943102,
+            "conditional": 0.008766342885792255,
+            "marginal": 0.002838590182363987
+          }
+        },
+        "conditional": {
+          "move": 0.35690760612487793,
+          "quadratics": {
+            "fixed": 0.013312295079231262,
+            "conditional": 0.000027877422326128,
+            "marginal": 0.003144690999761224
+          }
+        },
+        "marginal_diag": {
+          "move": 0.35282671451568604,
+          "quadratics": {
+            "fixed": 0.04195599630475044,
+            "conditional": 0.019496683031320572,
+            "marginal": 0.017231009900569916
+          }
+        },
+        "marginal": {
+          "move": 0.35736435651779175,
+          "quadratics": {
+            "fixed": 0.0034490444231778383,
+            "conditional": 0.004509848542511463,
+            "marginal": 0.0000252044883382041
+          }
+        }
+      },
+      "arms": {
+        "before": {
+          "adaptive": {
+            "val_BIDMC": 67.34656751939136,
+            "val_HK": 49.55000099746651,
+            "test_BIDMC": 69.82535520095298,
+            "test_HK": 46.848511295258746,
+            "unseen_ISBI_val": 21.004101769775268
+          },
+          "integrated": {
+            "val_BIDMC": 68.31107061663698,
+            "val_HK": 52.92116596958877,
+            "test_BIDMC": 70.40258785288759,
+            "test_HK": 49.290864120330134,
+            "unseen_ISBI_val": 13.39090400804941
+          }
+        },
+        "Sequential": {
+          "adaptive": {
+            "val_BIDMC": 59.420794894990635,
+            "val_HK": 72.37999161537729,
+            "test_BIDMC": 48.554831725229214,
+            "test_HK": 75.59412233104194,
+            "unseen_ISBI_val": 29.92115182474346
+          },
+          "integrated": {
+            "val_BIDMC": 57.242678578538985,
+            "val_HK": 72.16011084758205,
+            "test_BIDMC": 46.89200462555506,
+            "test_HK": 74.06004442834742,
+            "unseen_ISBI_val": 21.127949961479707
+          }
+        },
+        "Structured": {
+          "adaptive": {
+            "val_BIDMC": 61.254331536993035,
+            "val_HK": 71.01267439465553,
+            "test_BIDMC": 51.22954247227568,
+            "test_HK": 76.45799022812139,
+            "unseen_ISBI_val": 36.8398998658595
+          },
+          "integrated": {
+            "val_BIDMC": 60.98478928575481,
+            "val_HK": 72.45058312956168,
+            "test_BIDMC": 51.04077760955441,
+            "test_HK": 75.95557105692205,
+            "unseen_ISBI_val": 30.547836336990407
+          }
+        },
+        "fixed": {
+          "adaptive": {
+            "val_BIDMC": 61.093410590801554,
+            "val_HK": 70.29355253496405,
+            "test_BIDMC": 51.4363687064186,
+            "test_HK": 76.80767812478746,
+            "unseen_ISBI_val": 37.03130584830696
+          },
+          "integrated": {
+            "val_BIDMC": 61.70293169164058,
+            "val_HK": 71.43876074530661,
+            "test_BIDMC": 51.33997885534892,
+            "test_HK": 76.70618304015848,
+            "unseen_ISBI_val": 31.255621122608005
+          }
+        },
+        "conditional": {
+          "adaptive": {
+            "val_BIDMC": 61.490381532740166,
+            "val_HK": 71.61993751367201,
+            "test_BIDMC": 52.60287665182407,
+            "test_HK": 76.14219351130922,
+            "unseen_ISBI_val": 35.758483967721745
+          },
+          "integrated": {
+            "val_BIDMC": 61.31656036670357,
+            "val_HK": 72.69925619237065,
+            "test_BIDMC": 52.5181842340714,
+            "test_HK": 75.32212245657828,
+            "unseen_ISBI_val": 27.212666602753337
+          }
+        },
+        "marginal_diag": {
+          "adaptive": {
+            "val_BIDMC": 61.12946794279817,
+            "val_HK": 71.70913210511176,
+            "test_BIDMC": 50.00801434429275,
+            "test_HK": 75.74295264008649,
+            "unseen_ISBI_val": 29.281177172135354
+          },
+          "integrated": {
+            "val_BIDMC": 59.25839793980797,
+            "val_HK": 71.55334524250571,
+            "test_BIDMC": 48.47609435466062,
+            "test_HK": 74.42735795454031,
+            "unseen_ISBI_val": 20.994608485453874
+          }
+        },
+        "marginal": {
+          "adaptive": {
+            "val_BIDMC": 61.51254051530852,
+            "val_HK": 70.79325965987053,
+            "test_BIDMC": 52.84131285943588,
+            "test_HK": 76.85365989210352,
+            "unseen_ISBI_val": 37.34144099381933
+          },
+          "integrated": {
+            "val_BIDMC": 62.03871657005097,
+            "val_HK": 72.19292083765563,
+            "test_BIDMC": 52.85387737490062,
+            "test_HK": 76.55414256654369,
+            "unseen_ISBI_val": 30.520006519820598
+          }
+        }
+      }
+    },
+    "3": {
+      "geometry": {
+        "probes": 78,
+        "rank": 32,
+        "avg_gate": 0.18899711966514587,
+        "avg_abs_conditional_gap": 0.0010895980522036552,
+        "squared_gate_term": 0.00006906405906192958,
+        "fixed": {
+          "trace": 3473.5349123407423,
+          "kept": 3230.883205566191,
+          "fraction": 0.9301427183263768,
+          "ortho_error": 0.0000029802322387695312,
+          "overlap_with_marginal": 0.6836012601852417
+        },
+        "conditional": {
+          "trace": 2303.0530949892045,
+          "kept": 2062.7365417766764,
+          "fraction": 0.8956530556176107,
+          "ortho_error": 0.000002384185791015625,
+          "overlap_with_marginal": 0.7762472629547119
+        },
+        "marginal": {
+          "trace": 2089.2215624039745,
+          "kept": 1871.2872767765523,
+          "fraction": 0.8956863697229628,
+          "ortho_error": 0.0000027418136596679688,
+          "diagonal_trace": 1871.2872314453125
+        }
+      },
+      "updates": {
+        "fixed": {
+          "move": 0.354824960231781,
+          "quadratics": {
+            "fixed": 0.0000019810656795016257,
+            "conditional": 0.008801929652690887,
+            "marginal": 0.007182436063885689
+          }
+        },
+        "conditional": {
+          "move": 0.35430312156677246,
+          "quadratics": {
+            "fixed": 0.015589886344969273,
+            "conditional": 0.0000016021556348277954,
+            "marginal": 0.0023670331574976444
+          }
+        },
+        "marginal_diag": {
+          "move": 0.3523891866207123,
+          "quadratics": {
+            "fixed": 0.02058512344956398,
+            "conditional": 0.023938419297337532,
+            "marginal": 0.023283900693058968
+          }
+        },
+        "marginal": {
+          "move": 0.3540027439594269,
+          "quadratics": {
+            "fixed": 0.015937596559524536,
+            "conditional": 0.0019061524653807282,
+            "marginal": 0.0000018249232880407362
+          }
+        }
+      },
+      "arms": {
+        "before": {
+          "adaptive": {
+            "val_BIDMC": 69.89182783687365,
+            "val_HK": 50.765045315503,
+            "test_BIDMC": 72.74759460858716,
+            "test_HK": 46.22461905641498,
+            "unseen_ISBI_val": 18.051481396352166
+          },
+          "integrated": {
+            "val_BIDMC": 70.4524530446122,
+            "val_HK": 53.12170561083869,
+            "test_BIDMC": 73.30958234590406,
+            "test_HK": 47.042099433418116,
+            "unseen_ISBI_val": 11.17490453637271
+          }
+        },
+        "Sequential": {
+          "adaptive": {
+            "val_BIDMC": 59.77531987956299,
+            "val_HK": 70.22612172018435,
+            "test_BIDMC": 58.303351595448106,
+            "test_HK": 77.89907423414213,
+            "unseen_ISBI_val": 32.0474662703395
+          },
+          "integrated": {
+            "val_BIDMC": 60.19440193220382,
+            "val_HK": 70.8806557075707,
+            "test_BIDMC": 58.60491516400751,
+            "test_HK": 77.78949659681314,
+            "unseen_ISBI_val": 28.736941830286142
+          }
+        },
+        "Structured": {
+          "adaptive": {
+            "val_BIDMC": 60.629061980414754,
+            "val_HK": 70.37942362144557,
+            "test_BIDMC": 58.444029144714854,
+            "test_HK": 77.42251747204838,
+            "unseen_ISBI_val": 29.774915617688563
+          },
+          "integrated": {
+            "val_BIDMC": 60.92961427059547,
+            "val_HK": 70.74541450216188,
+            "test_BIDMC": 58.52882943707932,
+            "test_HK": 76.73435113699338,
+            "unseen_ISBI_val": 23.984726103364288
+          }
+        },
+        "fixed": {
+          "adaptive": {
+            "val_BIDMC": 61.349680561891105,
+            "val_HK": 69.75106588981753,
+            "test_BIDMC": 59.4968064248765,
+            "test_HK": 77.8988864219858,
+            "unseen_ISBI_val": 31.37507475167877
+          },
+          "integrated": {
+            "val_BIDMC": 61.67265734309445,
+            "val_HK": 70.2260398677501,
+            "test_BIDMC": 59.64735420605582,
+            "test_HK": 77.3656962496533,
+            "unseen_ISBI_val": 26.141717613537747
+          }
+        },
+        "conditional": {
+          "adaptive": {
+            "val_BIDMC": 61.33026688682035,
+            "val_HK": 70.16142684115107,
+            "test_BIDMC": 60.08601792027342,
+            "test_HK": 77.81892285169116,
+            "unseen_ISBI_val": 32.64891985792801
+          },
+          "integrated": {
+            "val_BIDMC": 61.53076596840047,
+            "val_HK": 70.4970826695653,
+            "test_BIDMC": 60.34143649554714,
+            "test_HK": 77.29363027983408,
+            "unseen_ISBI_val": 27.698079919234765
+          }
+        },
+        "marginal_diag": {
+          "adaptive": {
+            "val_BIDMC": 60.44162677477252,
+            "val_HK": 69.16328566971035,
+            "test_BIDMC": 59.54338804327868,
+            "test_HK": 78.02834435090548,
+            "unseen_ISBI_val": 30.920240711737666
+          },
+          "integrated": {
+            "val_BIDMC": 60.94305706032249,
+            "val_HK": 69.89223243708122,
+            "test_BIDMC": 59.88108452317539,
+            "test_HK": 77.94777040241513,
+            "unseen_ISBI_val": 27.88866102893322
+          }
+        },
+        "marginal": {
+          "adaptive": {
+            "val_BIDMC": 61.940097636785836,
+            "val_HK": 70.23673522840255,
+            "test_BIDMC": 60.34304910125552,
+            "test_HK": 77.56280158798137,
+            "unseen_ISBI_val": 33.00668055616936
+          },
+          "integrated": {
+            "val_BIDMC": 62.021959377090134,
+            "val_HK": 70.68384839263992,
+            "test_BIDMC": 60.53795500618237,
+            "test_HK": 77.16018348096442,
+            "unseen_ISBI_val": 28.38683177775406
+          }
+        }
+      }
+    }
+  }
+}
