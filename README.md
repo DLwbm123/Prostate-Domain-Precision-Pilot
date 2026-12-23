@@ -1,5 +1,7 @@
 # Two-site continual prostate segmentation
 
+[Basis and spectrum crossover on validation data](phase4/README.md)
+
 [Paired comparison of predictive Fisher matrices](phase3/REPORT.md)
 
 [Three-seed follow-up on scan normalization and retention](phase2/README.md)

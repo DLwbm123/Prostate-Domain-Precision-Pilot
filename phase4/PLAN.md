@@ -1,0 +1,14 @@
+# Direction and eigenvalue crossover on validation data
+
+This is a separate exploratory follow-up to phase 3. The mean retained trace in the marginal Fisher was only around 56% of that in the matched fixed-BN Fisher. The transferred penalty can change because of the directions, the spectrum including its scale, or their interaction. The goal is to isolate which part of the proposed marginal precision warrants further work. This is a direct diagnostic of the main method. No search, no new test scoring, no changes to the original results.
+
+## Frozen comparison
+Use the three saved phase 3 seed-specific rank-32 orthonormal bases and their descending eigenvalues. F indicates the matched fixed-BN computation and M the marginalized predictive computation. In each seed cross the source of the basis (first letter) with that of the spectrum (second letter). Use the previous FF and MM checkpoints and train only FM and MF. Apply the eigenvalues by descending index on each basis. Preserve the same ridge, proximal operator and common HK training as phase 3, including respective BIDMC initializations, SGD, BF16, permutations, 150 epochs and last checkpoint. No source examples, labels or features enter HK training. Swapping the spectrum changes both its trace and its shape. It is not a pure scalar-strength intervention.
+
+## Outcomes
+After all training, evaluate only the two BIDMC and two HK validation patients using the same marginalized whole-scan inference as phase 3. Confirm the original FF and MM validation site-level results within 1e-5 Dice points. Never load test inputs or use their scores here. Use equal patients within each site and equal site weights. Report signed old-site change and HK acquisition from the archived first-stage validation scores. Analyze all 3 paired seeds. Do not infer statistical significance or generalization from these four validation cases.
+
+Use two simple direction effects MF-FF and MM-FM, and two spectrum effects FM-FF and MM-MF. Average the respective effects at the two levels. Interaction is MM-MF-FM+FF. Check the identity that the two averaged effects sum to MM-FF. To support a direction benefit require mean BIDMC and two-site gains at each spectrum with at least two positive two-site seeds at each level and at most one point mean HK loss at each level. Evaluate spectrum with the analogous rule. If effects are inconsistent, retain the negative finding and make no selection based on the test results.
+
+## Boundaries
+Original read-only directory 4013235194 bytes at setup. Dedicated output initially a 3-byte mount probe. Six new checkpoints totaling about 70 MB, expected under 200 MB with logs, 1 GB storage guard. Hard deadline 90 minutes from launch including retries, no per-epoch snapshots. Stop after paired validation or on a failed device, reconstruction, storage, numerical or reference check. Only release source and site-level summaries, never factors or checkpoints.
